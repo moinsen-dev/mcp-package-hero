@@ -1,0 +1,43 @@
+{
+  "decision" : {
+    "decided_at" : "2026-10-24T17:41:33Z",
+    "reason" : "Decided by you",
+    "retired_before" : false,
+    "review_at" : "2027-01-22T17:41:33Z",
+    "source" : "user",
+    "verdict" : "park"
+  },
+  "frozen" : true,
+  "git" : {
+    "github_url" : "https:\/\/github.com\/moinsen-dev\/mcp-package-hero",
+    "has_uncommitted_changes" : false,
+    "is_repo" : true
+  },
+  "project_path" : "\/Users\/udi\/work\/moinsen\/opensource\/mcp-package-hero",
+  "pumuckl_version" : 1,
+  "report" : {
+    "accent" : "#F5A623",
+    "ai_note" : "Dein MCP-Server ist mit vier Ökosystemen, Qualitätsbewertung und llms.txt-Support schon erstaunlich fertig – ein kleiner Schubs genügt, und er glänzt wieder.",
+    "ai_suggestion" : "Führe `uv sync` und die Testsuite aus, aktualisiere FastMCP (aktuell 2.12) und die Abhängigkeiten, und prüfe, ob die PyPI-, npm-, pub.dev- und crates.io-Endpunkte noch funktionieren.",
+    "effort_to_complete" : 80,
+    "impact" : 62,
+    "overall_gem_score" : 68,
+    "progress" : 85,
+    "re_entry_action" : "Repo klonen bzw. öffnen, `uv sync` ausführen und die Tests gegen aktuelle Abhängigkeiten laufen lassen",
+    "re_entry_effort" : "~2h",
+    "re_entry_why" : "Nach fast einem Jahr Pause zeigt sich sofort, ob FastMCP-Updates oder geänderte Registry-APIs etwas gebrochen haben.",
+    "recency" : 15,
+    "resumption_ease" : 78,
+    "vision" : "Der go-to MCP-Server, mit dem KI-Assistenten Paketversionen und Paketqualität über Python, JavaScript, Dart und Rust hinweg zuverlässig bewerten."
+  },
+  "retired" : true,
+  "scoring" : {
+    "ai_note" : "Dein MCP-Server ist mit vier Ökosystemen, Qualitätsbewertung und llms.txt-Support schon erstaunlich fertig – ein kleiner Schubs genügt, und er glänzt wieder.",
+    "ai_suggestion" : "Führe `uv sync` und die Testsuite aus, aktualisiere FastMCP (aktuell 2.12) und die Abhängigkeiten, und prüfe, ob die PyPI-, npm-, pub.dev- und crates.io-Endpunkte noch funktionieren.",
+    "effort_to_complete" : 80,
+    "impact" : 62,
+    "overall_gem_score" : 68,
+    "progress" : 85,
+    "recency" : 15
+  }
+}
